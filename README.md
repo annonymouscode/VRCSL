@@ -95,15 +95,6 @@ python scripts/prepare_posts.py generic --csv /path/to/tseqd.csv --id_col id --t
     --out data/tseqd/posts.csv
 ```
 
-| Class (TSEqD) | Train | Val | Test |
-|---|---|---|---|
-| Rescue and donation | 1,370 | 172 | 171 |
-| Not relevant / cannot judge | 1,357 | 170 | 169 |
-| Injured or dead people | 580 | 73 | 72 |
-| Other relevant information | 390 | 48 | 49 |
-| Affected individuals | 228 | 28 | 29 |
-| *Total* | 3,925 | 491 | 490 |
-
 ## Pipeline
 
 ### 1. Generate VLM rationales and concepts

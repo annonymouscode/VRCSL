@@ -85,7 +85,7 @@ python scripts/prepare_posts.py crisismmd --tsv_dir /path/to/tsvs --image_root /
 | Infrastructure and utility damage | infrastructure and utility damage, vehicle damage | 612 | 80 | 81 |
 | Rescue, volunteering or donation | rescue, volunteering or donation effort | 912 | 149 | 126 |
 | Not humanitarian | not humanitarian | 3,252 | 521 | 504 |
-| *Total* | *("other relevant information" removed)* | 4,847 | 759 | 720 |
+| *Total* | | 4,847 | 759 | 720 |
 
 **TSEqD.** Use any CSV with the columns `id, text, image, label, split`:
 

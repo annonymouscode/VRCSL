@@ -66,7 +66,7 @@ python scripts/aggregate.py
 
 ## Data
 
-**CrisisMMD v2.0.** Download it from the [CrisisMMD page](https://crisisnlp.qcri.org/crisismmd). You need the humanitarian-task TSVs (`task_humanitarian_text_img_{train,dev,test}.tsv`) and the `data_image/` folder. First inspect the TSVs: this shows the columns, label counts, and whether they are the agreed-label or the full version.
+**CrisisMMD v2.0.** Download it from the [CrisisMMD page](https://www.kaggle.com/datasets/seaninggg/crisismmd-multimodal-crisis-dataset). You need the humanitarian-task TSVs (`task_humanitarian_text_img_{train,dev,test}.tsv`) and the `data_image/` folder. First inspect the TSVs: this shows the columns, label counts, and whether they are the agreed-label or the full version.
 
 ```bash
 python scripts/prepare_posts.py inspect --tsv_dir /path/to/tsvs --image_root /path/to/data_image

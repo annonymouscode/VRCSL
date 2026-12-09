@@ -191,7 +191,7 @@ Efficiency per post:
 
 | Component | Cost |
 |---|---|
-| Trainable head | 0.0038 GFLOPs |
-| Frozen CLIP (image + 6 text strings) | 43.6 GFLOPs |
+| Trainable head | 0.0093 GFLOPs |
+| Frozen CLIP (image + 6 text strings) | 23.6 GFLOPs |
 | VLM generation | 1.3 s (A100, offline, once per post) |
 

@@ -1,0 +1,16 @@
+You are analysing a social-media post shared during a natural disaster.
+Post text: "{text}"
+The image is attached.
+
+Answer four questions about THIS post only.
+1. attribution: which modality carries the humanitarian information?
+   - "text" if the text contains it and the image adds little or nothing,
+   - "image" if the image shows it and the text adds little or nothing,
+   - "both" only if the text and the image EACH convey the same humanitarian information on their own.
+2. rationale: one sentence justifying the choice, saying what the text states and what the image shows.
+3. damage_concepts: up to 2 short phrases naming damage that is actually visible in the image or stated in the text. Write "none" if there is no damage.
+4. support_concepts: up to 2 short phrases naming rescue, aid, donation or volunteering that is actually visible in the image or stated in the text. Write "none" if there is none.
+Do not copy wording from these instructions and do not invent anything that is not in this post.
+
+Answer ONLY with JSON:
+{"attribution": "...", "rationale": "...", "damage_concepts": ["...", "..."], "support_concepts": ["...", "..."]}

@@ -1,0 +1,11 @@
+{
+ "_comment": "EDIT THIS to match the paper's four classes. Keys = original CrisisMMD humanitarian labels, values = paper class (null = drop).",
+ "affected_individuals": "affected_individuals",
+ "injured_or_dead_people": "affected_individuals",
+ "missing_or_found_people": "affected_individuals",
+ "infrastructure_and_utility_damage": "infrastructure_and_utility_damage",
+ "vehicle_damage": "infrastructure_and_utility_damage",
+ "rescue_volunteering_or_donation_effort": "rescue_volunteering_or_donation_effort",
+ "other_relevant_information": null,
+ "not_humanitarian": "not_humanitarian"
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+cache/*.pt
+results/
+tables/
+logs/
+*.log
+*.zip
+.venv/
+vrcsl_env/

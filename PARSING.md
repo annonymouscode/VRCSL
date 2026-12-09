@@ -45,15 +45,3 @@ The model is asked for one JSON object:
    - Missing slots are padded as empty.
    - Slots 1–2 form the damage group D and slots 3–4 the support group S.
 
-## Statistics (CrisisMMD, 7,265 posts)
-
-| Statistic | Value |
-|---|---|
-| JSON parse failures | 2.5% |
-| No explicit attribution (ν = 0) | 0.6% |
-| Attribution text / image / both | 64.0% / 17.8% / 17.5% |
-| Empty damage / support slots | 47.6% / 71.8% |
-
-## Note on prompt design
-
-An earlier prompt (v1) gave example phrases ("collapsed building", "flooded road", "rescue team", "donation drive"). The model copied them in roughly half of all outputs, and labelled 89% of posts as "both". The v2 prompt contains no example phrases, explicitly forbids copying from the instructions, and allows "both" only when each modality conveys the information on its own. Check concept-frequency statistics after generation (`scripts/analyze_rationales.py`) to catch template copying.

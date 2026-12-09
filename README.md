@@ -101,7 +101,7 @@ python scripts/prepare_posts.py generic --csv /path/to/tseqd.csv --id_col id --t
 | Injured or dead people | 580 | 73 | 72 |
 | Other relevant information | 390 | 48 | 49 |
 | Affected individuals | 228 | 28 | 29 |
-| *Total* | 3,925 | 491 | 490 |
+| *Total* | 2,568 | 321 | 321 |
 
 ## Pipeline
 
